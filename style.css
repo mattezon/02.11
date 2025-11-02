@@ -1,0 +1,8 @@
+/* Пустой стиль — будет изменён в ветке dark-theme */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #ffffff;
+    color: #000000;
+}
